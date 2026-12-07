@@ -6,6 +6,7 @@ description 'Discord data cache (username, displayName, avatar) of connected pla
 author 'IlMelons & Rico'
 version '1.0.0'
 repository 'https://github.com/Monarch-Devs/mnr_discordapi'
+checker 'https://raw.githubusercontent.com/Monarch-Devs/mnr_discordapi/refs/heads/main/version.json'
 
 server_only 'yes'
 

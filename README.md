@@ -15,5 +15,5 @@ THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPL
 
 ## LINKS
 - [Discord](https://discord.gg/WKtk65yBC6)
-- Documentation (Coming Soon)
+- [Documentation](https://monarch-devs.com/docs/mnr_discordapi)
 - [Repository](https://github.com/Monarch-Devs/mnr_discordapi)
